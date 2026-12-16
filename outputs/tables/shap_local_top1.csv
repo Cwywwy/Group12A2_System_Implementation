@@ -1,0 +1,10 @@
+feature,shap_value
+receivables_turnover,-2.3762867202755245
+revenue_growth,-1.228737321369837
+leverage,-1.0008103484250148
+ocf_to_assets,-0.8208863303068845
+sentiment_balance,-0.7518070299425849
+uncertainty_ratio,-0.6194130686519759
+accruals_to_assets,-0.6074408775259764
+readability,0.09095646070459544
+roa,-0.06513487492437268

@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.tox/
+
+# Raw data and licensed datasets (41 GB, excluded from the repository)
+data/
+
+# Local-only archive: presentation, speech, old drafts, course materials and
+# submitted packages are kept here and never published.
+/local_archive/
+
+# CNINFO listed-company dataset (licensed)
+STK_*
+
+# Univer course scaffolding / materials (large binaries)
+*.univer
+
+# Course requirement documents (not part of the paper deliverable)
+Grading and Report Requirement for FinTech 2026-Modified.docx
+Financial_Disclosure_Quality_Assessment_English_Outline(1).docx
+Copyright notice.pdf
+
+# Word / Office temporary files
+~$*
+
+# OS
+Thumbs.db
+.DS_Store
+# scratch artifacts from layout probing are not deliverables
+outputs/.tmp/shots/
+outputs/.tmp/shots56/
+outputs/.tmp/deck_png2/
+outputs/.tmp/deck_png3/
+outputs/.tmp/deck_v02_png/
+outputs/.tmp/deck_v02b_png/
+outputs/.tmp/test_*
+outputs/.tmp/probe*
+outputs/.tmp/*_check.pdf
+outputs/.tmp/*_check.univer
+outputs/.tmp/cn_paras.txt
+outputs/.tmp/*.pdf
+outputs/.tmp/*.py
+
+# staged-for-deletion folder from the 2026-11-11 tidy-up
+_trash/
+
+# scratch area for rebuild intermediates
+outputs/.tmp/
+
+# one-off scripts live in scripts/archive/
+outputs/.tmp_*.py
+
+# Working scratch (dumps, probes, rendered pages)
+outputs/work/
+tmp/
+*.md.bak
+
+# Superseded local drafts kept beside the final presentation files
+/Disclosure_Risk_Presentation_2021_2025.pptx
+/Disclosure_Risk_Presentation_2021_2025_v2.pptx
+/Presentation_Speech_EN.docx
+/演讲稿.md
+
+# Tutorial exports are generated locally; the Markdown source is in docs/
+/REPRODUCTION_TUTORIAL_EN_ZH.docx
+/REPRODUCTION_TUTORIAL_EN_ZH.pdf
+
+# Legacy submission packages and locally regenerated code packages
+submit/
+*- Submission.zip
+*- Supplementary.zip
+/Group12A2_Reproducible_Code_Package_*.zip
