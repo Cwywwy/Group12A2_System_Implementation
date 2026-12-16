@@ -4,8 +4,8 @@
 - 项目：Group 12A2 · Introduction to FinTech 期末论文
 - 当前 Python：3.12.14（`.venv\Scripts\python.exe`）
 - 执行位置：`D:\UM study life\session 1\Intro Fintec\Final\DSW`
-- 现有远程：`https://github.com/Cwywwy/Group12A2_System_Implementation.git`
-- 状态：待用户确认
+- 新仓库远程：`https://github.com/Cwywwy/Group12A2_System_Implementation.git`
+- 状态：已完成（2026-12-17）
 
 ## 1. 目标与范围
 
@@ -203,6 +203,11 @@ local_archive/
 5. **GitHub 改名与重定向**：旧库改名后，旧链接可能重定向到私有库；新库使用原名。原克隆需要重新绑定新远程，组员需重新克隆。
 6. **隐私边界**：旧库转为私有只能阻止公开访问；公有云 Git 历史仍完整保存在旧库中。需要彻底销毁历史时应另行走“删除仓库”或历史重写方案，本计划不做该操作。
 
-## 8. 确认
+## 8. 执行结果（2026-12-17）
 
-请确认本计划。确认后按 P1–P5 执行；如需调整保留范围、旧库处置或旧分支处理方式，请在此阶段指出。
+- 用户确认后完成 P1–P5；新公开仓库 `https://github.com/Cwywwy/Group12A2_System_Implementation` 只保留整理后的 `main`，无旧提交与标签，首个干净提交为 `0e8c6a9`（289 个文件）。
+- 旧仓库已更名为 `Group12A2_System_Implementation_legacy`，设为私有并归档；远程保留 `main`、`main2`、`main3` 分支与 `v0.1-baseline`、`v0.2-calibrated`、`v0.3-events` 标签。
+- 本地曾存在但未推送的 `feature/panel-2021-2025` 与 `dsh-c79d9edd-f142` 分支保存在 `local_archive/git_history/` 的完整 bundle 与旧 `.git` 元数据备份中。
+- 公开仓库根目录仅有 `.gitignore`、`README.md`、`GUIDE.md`、`CHANGELOG.md`、`requirements.txt`、`pytest.ini` 及核心目录；`local_archive/`、`data/`、`.venv/`、`tmp/` 均不入库。
+- 验证：全量 pytest 235 通过、6 跳过、0 失败；Markdown 相对链接 0 失效；代码包暂存构建与教程 Word 重建通过；报告见 `tests/reports/2026-12-17-01-06.report-1.md`。
+- 本计划书已按约定归档到 `.github/plans/done/`。

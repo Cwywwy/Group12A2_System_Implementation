@@ -84,7 +84,7 @@ data/
 | `tutorial_exports/` | 教程 Word/PDF 导出物 |
 | `git_history/` | 旧仓库全部引用与标签的 git bundle 备份 |
 
-旧仓库已更名为 `Group12A2_System_Implementation_legacy` 并转为私有归档；其 `main2`、`main3`、`feature/panel-2021-2025` 等分支与全部历史只保留在那里。公开仓库只保留整理后的 `main`，因此旧标签（`v0.1-baseline`、`v0.2-calibrated`、`v0.3-events`）不再存在于公开仓库。**如需查阅曾经记录，请联系作者（GitHub: [@Cwywwy](https://github.com/Cwywwy)）。**
+旧仓库已更名为 `Group12A2_System_Implementation_legacy` 并转为私有归档；其 `main`、`main2`、`main3` 分支、全部历史与标签（`v0.1-baseline`、`v0.2-calibrated`、`v0.3-events`）保留在那里。本地曾存在但未推送的 `feature/panel-2021-2025` 与 `dsh-c79d9edd-f142` 分支保存在本地归档的旧 Git 备份中。公开仓库只保留整理后的 `main`。**如需查阅曾经记录，请联系作者（GitHub: [@Cwywwy](https://github.com/Cwywwy)）。**
 
 ## 七、文档勘误约定
 
